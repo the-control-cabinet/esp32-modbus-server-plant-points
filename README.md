@@ -1,9 +1,8 @@
-# ESP32 as a Modbus Server: Serving Plant Points to Real Controllers (Design Stage)
-
+# ESP32 as a Modbus Server: Serving Plant Points to Real Controllers
 **Closing the loop between field devices and real BMS/PLC controllers: an ESPHome board acts as a Modbus server (slave), publishing plant points in a documented register map so the rig's Trend IQ411, a CODESYS soft-PLC or any Modbus client can read them, the reverse of the earlier Modbus projects where the ESP was the client.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-Modbus%20server-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
@@ -11,9 +10,9 @@
 > - **Role reversal:** in the water-metering project the ESP polls a meter (client/master); here it **is** the device (server/slave).
 > - **Transport:** Modbus RTU over RS485 using ESPHome's Modbus server capability ⟨confirm the component and its options in the current ESPHome⟩; Modbus TCP via an RTU-to-TCP gateway or a custom component ⟨choose⟩.
 > - **Register map:** holding/input registers with scaling (e.g. temp × 10 as INT16), documented like a manufacturer's map.
-> - **Clients:** CODESYS (PLC re-implementation, #13), the Trend IQ411 (if it has a Modbus option ⟨verify⟩), Modbus Poll for testing.
+> - **Clients:** CODESYS (PLC re-implementation), the Trend IQ411 (if it has a Modbus option ⟨verify⟩), Modbus Poll for testing.
 
-**Portfolio position:** Field level · protocol. Builds on: [Modbus RTU metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Modbus TCP lab](https://github.com/the-control-cabinet/modbus-tcp-data-collector). Feeds: [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning) · PLC re-implementation (#13)
+**Portfolio position:** Field level · protocol. Builds on: [Modbus RTU metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Modbus TCP lab](https://github.com/the-control-cabinet/modbus-tcp-data-collector). Feeds: [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning) · PLC re-implementation
 
 ---
 

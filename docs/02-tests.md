@@ -8,4 +8,4 @@
 | Read holding (FC03) | Setpoint readable |
 | Illegal address | Exception response returned |
 | Bus loss | Client times out cleanly; the ESP keeps running |
-| CODESYS client | Reads points into a PLC program (#13) |
+| CODESYS client | Reads points into a PLC program |
