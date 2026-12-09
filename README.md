@@ -11,6 +11,8 @@
 > - **Transport:** Modbus RTU over RS485 using ESPHome's Modbus server capability ⟨confirm the component and its options in the current ESPHome⟩; Modbus TCP via an RTU-to-TCP gateway or a custom component ⟨choose⟩.
 > - **Register map:** holding/input registers with scaling (e.g. temp × 10 as INT16), documented like a manufacturer's map.
 > - **Clients:** CODESYS (PLC re-implementation), the Trend IQ411 (if it has a Modbus option ⟨verify⟩), Modbus Poll for testing.
+>
+> **Where it stands (9 Dec 2026):** design stage: register map v1 and test plan drafted; RS485 and Modbus RTU experience from the water meter; the ESPHome server component, first reads from Modbus Poll and a CODESYS client are next.
 
 **Portfolio position:** Field level · protocol. Builds on: [Modbus RTU metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Modbus TCP lab](https://github.com/the-control-cabinet/modbus-tcp-data-collector). Feeds: [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning) · PLC re-implementation
 
